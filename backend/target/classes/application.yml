@@ -1,0 +1,38 @@
+server:
+  port: 8080
+
+spring:
+  application:
+    name: personal-blog-system
+  datasource:
+    driver-class-name: com.microsoft.sqlserver.jdbc.SQLServerDriver
+    url: jdbc:sqlserver://localhost\\SQLEXPRESS;databaseName=BlogDB;encrypt=true;trustServerCertificate=true;loginTimeout=30
+    username: bloguser
+    password: ReplaceWithYourStrongPassword
+  jackson:
+    time-zone: Asia/Shanghai
+    date-format: yyyy-MM-dd HH:mm:ss
+  servlet:
+    multipart:
+      max-file-size: 20MB
+      max-request-size: 50MB
+
+mybatis-plus:
+  configuration:
+    map-underscore-to-camel-case: true
+    log-impl: org.apache.ibatis.logging.stdout.StdOutImpl
+
+springdoc:
+  swagger-ui:
+    path: /swagger-ui.html
+  api-docs:
+    path: /v3/api-docs
+
+blog:
+  jwt-secret: please-change-this-secret-before-deploying
+  jwt-expire-seconds: 864000
+  upload-dir: ${user.dir}/uploads
+  bootstrap-admin-username: admin
+  bootstrap-admin-password: Admin@123456
+  bootstrap-admin-email: admin@example.com
+  bootstrap-admin-nickname: 管理员

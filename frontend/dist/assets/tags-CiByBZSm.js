@@ -1,0 +1,1 @@
+import{x as a}from"./index-Dtp_pXW7.js";const g={list:()=>a.get("/tags"),detail:t=>a.get(`/tags/${t}`),posts:(t,s)=>a.get(`/tags/${t}/posts`,{params:s}),adminPage:t=>a.get("/admin/tags",{params:t}),save:t=>a.post("/admin/tags",t),update:(t,s)=>a.put(`/admin/tags/${t}`,s),delete:t=>a.delete(`/admin/tags/${t}`)};export{g as t};

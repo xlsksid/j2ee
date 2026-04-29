@@ -1,0 +1,1 @@
+import{x as t}from"./index-Dtp_pXW7.js";const o={listByPost:e=>t.get(`/posts/${e}/comments`),add:(e,m)=>t.post(`/posts/${e}/comments`,m),delete:e=>t.delete(`/comments/${e}`),adminPage:e=>t.get("/admin/comments",{params:e}),adminDelete:e=>t.delete(`/admin/comments/${e}`)};export{o as c};
